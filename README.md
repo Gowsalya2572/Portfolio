@@ -6,4 +6,4 @@ I'm a Computer Science Engineering graduate passionate about building responsive
 
 🌐 Live Portfolio
 
-🔗 portfolio-sandy-theta-63.vercel.app
+🔗https://portfolio-sandy-theta-63.vercel.app
