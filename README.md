@@ -1,4 +1,4 @@
-👩‍💻 Gowsalya M | Frontend Developer Portfolio
+👩‍💻 Gowsalya M | Developer Portfolio
 
 Welcome to my personal portfolio repository!
 
